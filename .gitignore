@@ -1,0 +1,9 @@
+# Dati personali e backup locali
+docshield_data.json
+*.json
+
+# Cartelle e file temporanei di compilazione PyInstaller
+build/
+dist/
+*.spec
+__pycache__/
